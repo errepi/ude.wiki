@@ -1,1 +1,1 @@
-I am not currently maintaining the project. Here https://github.com/UniversalCharsetDetector/ude is a branch actively maintained.
+I am not maintaining the project. There is a branch that I've been told is maintained here: https://github.com/UniversalCharsetDetector/ude
